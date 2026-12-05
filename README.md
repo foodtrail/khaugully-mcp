@@ -2,7 +2,7 @@
 
 Official [Model Context Protocol (MCP)](https://modelcontextprotocol.io/) server for **[Khau Gully](https://khaugully.app)** — the dish-rating and curated walking food trail app.
 
-Connect your AI assistants (Claude, Cursor, Windsurf, custom agents) directly to verified, street-by-street food trails, dish scores, and iOS turn-by-turn navigation across **17 global culinary capitals**.
+Connect your AI assistants (Claude, Cursor, Windsurf, custom agents) directly to verified, street-by-street food trails, dish scores, and iOS turn-by-turn navigation across **33 global culinary capitals**.
 
 [![Smithery](https://smithery.ai/badge/@foodtrail/khaugully-mcp)](https://smithery.ai/server/@foodtrail/khaugully-mcp)
 [![mcptry](https://mcptry.com/badge/app.khaugully/khaugully)](https://mcptry.com/servers/app.khaugully/khaugully)
@@ -21,7 +21,7 @@ Every trail features exactly 5 ranked sequential stops organized logically as a 
 
 ## 🛠️ Tools Exposed
 
-1. **`list_food_cities`**: Returns all 17 supported global cities with active trail IDs, stop counts, and web guides.
+1. **`list_food_cities`**: Returns all 33 supported global cities with active trail IDs, stop counts, and web guides.
 2. **`get_curated_trail`**: Fetches the complete 5-stop walking food itinerary for a city, including ranked dishes, restaurant details, GPS coordinates, and deep links.
 3. **`find_best_dishes`**: Searches top-rated dishes and local specialties within any city.
 4. **`get_app_deep_link`**: Generates iOS native scheme links (`trail://app/trail/{id}`) and universal web links (`https://khaugully.app/trail/{id}`) for mobile users.

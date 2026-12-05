@@ -1,7 +1,7 @@
 {
   "name": "khaugully-mcp",
   "version": "1.0.0",
-  "description": "Official Model Context Protocol (MCP) server for Khau Gully — curated food trails, dish ratings, and iOS navigation across 17 global culinary capitals.",
+  "description": "Official Model Context Protocol (MCP) server for Khau Gully — curated food trails, dish ratings, and iOS navigation across 33 global culinary capitals.",
   "main": "index.js",
   "bin": {
     "khaugully-mcp": "./bin/cli.js"
